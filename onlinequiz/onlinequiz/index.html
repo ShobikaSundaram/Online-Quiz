@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Home Page Container -->
+    <div id="home-page" class="page active">
+        <div class="container">
+            <h1 class="title">Online Quiz Application</h1>
+            <p class="subtitle">Test your knowledge with our interactive quiz</p>
+            <button id="start-btn" class="btn primary">Start Quiz</button>
+        </div>
+    </div>
+
+    <!-- Quiz Page Container -->
+    <div id="quiz-page" class="page">
+        <div class="container">
+            <!-- Quiz Header -->
+            <div class="quiz-header">
+                <div class="question-counter">
+                    <span id="current-question">1</span> / <span id="total-questions">5</span>
+                </div>
+                <div class="timer">
+                    <span id="timer">10</span>s
+                </div>
+            </div>
+
+            <!-- Question Container -->
+            <div class="question-container">
+                <h2 id="question-text">Question will appear here</h2>
+                
+                <!-- Answer Options -->
+                <div class="options-container">
+                    <button class="option-btn" data-option="0">
+                        <span class="option-letter">A</span>
+                        <span class="option-text">Option A</span>
+                    </button>
+                    <button class="option-btn" data-option="1">
+                        <span class="option-letter">B</span>
+                        <span class="option-text">Option B</span>
+                    </button>
+                    <button class="option-btn" data-option="2">
+                        <span class="option-letter">C</span>
+                        <span class="option-text">Option C</span>
+                    </button>
+                    <button class="option-btn" data-option="3">
+                        <span class="option-letter">D</span>
+                        <span class="option-text">Option D</span>
+                    </button>
+                </div>
+
+                <!-- Next Button -->
+                <button id="next-btn" class="btn primary" disabled>Next Question</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Result Page Container -->
+    <div id="result-page" class="page">
+        <div class="container">
+            <div class="result-container">
+                <h1 class="result-title">Quiz Complete!</h1>
+                
+                <!-- Score Display -->
+                <div class="score-display">
+                    <div class="score-circle">
+                        <span id="score-percentage">0%</span>
+                    </div>
+                </div>
+
+                <!-- Result Details -->
+                <div class="result-details">
+                    <div class="result-item">
+                        <span class="label">Total Score:</span>
+                        <span id="total-score">0/5</span>
+                    </div>
+                    <div class="result-item correct">
+                        <span class="label">Correct Answers:</span>
+                        <span id="correct-answers">0</span>
+                    </div>
+                    <div class="result-item wrong">
+                        <span class="label">Wrong Answers:</span>
+                        <span id="wrong-answers">0</span>
+                    </div>
+                </div>
+
+                <!-- Restart Button -->
+                <button id="restart-btn" class="btn primary">Take Quiz Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
